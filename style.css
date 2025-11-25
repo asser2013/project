@@ -1,0 +1,58 @@
+  h1{
+    color:black;
+    width: 400px;
+}
+ img{
+    width: 200px;
+    height: 200px;
+ } */
+    img{
+    width: 200px;
+  }
+  .par{
+    display: flex;
+    justify-content: space-between;
+  }
+  .par div{
+    width: 200px;
+    padding: 10px;
+    background-color: beige;
+  } 
+body{
+    height: 1000px;
+}
+
+.pos{
+    width: 200px;
+    height: 100px;
+    background-color: antiquewhite;
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+}  
+
+.devo{
+  background-color: aquamarine;
+  width: 200px;
+  height: 200px;
+}
+@media (max-width:600px){
+  .devo
+{
+background-color: black;
+}
+}
+
+@media (min-width:601px) and (max-width:800px){
+  .devo
+  {
+    background-color:white;
+  }
+  
+}
+@media (min-width:801px){
+  .devo
+  {
+    background-color:blue;
+  }
+}
